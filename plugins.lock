@@ -1,0 +1,17 @@
+# Plugins installed at user scope on every knowledge-work VM.
+# Format: plugin@marketplace  marketplace-source (owner/repo or git URL)
+# All come from claude-setup's marketplace, which pins any third-party plugin to an exact commit.
+#
+# Not installed: outerpale-devops (Outer-Pale engineering only) and send-to-todoist (a desktop-app mod; VMs have no app UI).
+
+# Magister: a background second perspective at design and decision moments; findings go to OneDrive Claude/magister/.
+magister@claude-setup harry-burton-dev/claude-setup
+
+# magister-avatar: a mod; in the cloud it cuts Magister's report to the session down to the finding's link.
+magister-avatar@claude-setup harry-burton-dev/claude-setup
+
+# Global memory every session shares (OneDrive Claude/memory/_global/).
+outerpale-mem-global@claude-setup harry-burton-dev/claude-setup
+
+# Langfuse observability: sends each turn to Harry's Langfuse. Needs the environment variables and network secret in README.md.
+langfuse-observability@claude-setup harry-burton-dev/claude-setup
