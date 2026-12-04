@@ -7,7 +7,7 @@ Harry's Claude setup for **knowledge work in Claude Code cloud VMs**: research, 
 | File | What it is |
 |---|---|
 | `home/CLAUDE.md` | The VM's user instructions, installed as `~/.claude/CLAUDE.md`. It's kept out of the repository root so a session started in this repository doesn't load it twice |
-| `plugins.lock` | Plugins installed at user scope, all from claude-setup's marketplace: `magister`, `magister-avatar`, `outerpale-mem-global`, `langfuse-observability`. Not `outerpale-devops` or `send-to-todoist` |
+| `plugins.lock` | Plugins installed at user scope, all from claude-setup's marketplace: `magister`, `magister-avatar`, `outerpale-mem-global`, `langfuse-observability`, `academic-research-skills`. Not `outerpale-devops` or `send-to-todoist` |
 | `install.sh` | Installs the above into `~/.claude`. Safe to run again |
 | `cloud/bootstrap.sh` | The script to paste into the cloud environment, once. It clones this repository and runs `cloud/setup.sh` |
 | `cloud/setup.sh` | What the VM runs: `install.sh`, then writes `~/.claude/cowork-setup.status` |
@@ -25,7 +25,7 @@ Harry's Claude setup for **knowledge work in Claude Code cloud VMs**: research, 
 
 1. `cat ~/.claude/cowork-setup.status` should say `warnings: none`.
 2. `/context` should list `/root/.claude/CLAUDE.md` under Memory files.
-3. `claude plugin list` should show the four plugins enabled.
+3. `claude plugin list` should show the five plugins enabled.
 4. Ask the session to save a test note. It should land in a subfolder of `divine-freedom` in Drive, and on the PC after sync.
 
 ## Change it
